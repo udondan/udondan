@@ -17,6 +17,7 @@ My favorite language is Rust. Go, TypeScript and Python where they fit. I've als
 - [anton](https://github.com/udondan/anton): SDK, CLI, MCP server and agent skill for the [anton.app](https://anton.app) learning platform
 - [lanis](https://github.com/udondan/lanis): SDK, CLI and MCP server for Schulportal Hessen (Lanis)
 - [dsbmobile](https://github.com/udondan/dsbmobile): SDK, CLI and MCP server for DSBmobile, the app many German schools use for substitution plans
+- [geg-gastro](https://github.com/udondan/geg-gastro): CLI and MCP server for ordering school meals on the GEG Gastro portal
 
 #### 🏠 Home & getting around
 
